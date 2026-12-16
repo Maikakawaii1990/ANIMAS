@@ -1,0 +1,2 @@
+{ "exterior": ["orig_6.jpg","orig_10.jpg"], "pasillo_iluminado": ["orig_7.jpg"], "estancia_iluminada": ["orig_28.jpg","orig_20.jpg"],
+  "oscuro_linterna": ["orig_24.jpg","orig_22.jpg"], "herramienta_mano": ["orig_15.jpg"], "furgoneta": ["orig_16.jpg"], "salon_atmosfera": ["orig_11.jpg"] }
